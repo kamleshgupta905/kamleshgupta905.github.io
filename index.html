@@ -3,25 +3,75 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#fff9f6">
-<title>Arrow King · Kamlesh Gupta</title>
+<title>Test Arrow King on Android · Kamlesh Gupta</title>
+<meta name="description" content="Join the Arrow King Android playtest. Try a puzzle, explore the daily challenge and tell us what felt tricky.">
+<meta property="og:image" content="https://kamleshgupta905.github.io/icon.png">
 <link rel="icon" href="icon.png">
 <style>
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:1.4rem;color:#09364d;text-align:center;background:radial-gradient(ellipse 53% 41% at 0 0,#cdb5ff 0 54%,transparent 54.4%),radial-gradient(ellipse 76% 43% at 102% 104%,#e8d9ff 50%,#97efe6 50.5% 69%,transparent 69.5%),#fff9f6;font:1.05rem/1.6 system-ui,sans-serif}
-main{max-width:30rem;margin:3rem auto}
-img{width:min(31vw,9rem);height:auto;filter:drop-shadow(0 10px 10px #55238924);border-radius:24%}
-h1{font-size:clamp(2.5rem,11vw,4.2rem);line-height:1.05;letter-spacing:-.06em;margin:1.25rem 0 .7rem;font-weight:900}
+body{background-attachment:fixed;padding:clamp(1rem,4vw,3rem)}
+main{width:min(100%,58rem);position:relative}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+nav{padding:4px;border:1px solid #ebe1ef;border-radius:2rem;background:white}
+button{cursor:pointer;font:700 .97rem/1.45 system-ui;padding:.5rem .8rem;border:0;color:#09364d;background:transparent;border-radius:2rem}
+button[aria-pressed=true]{background:#7035db;color:white}
+section{display:grid;grid-template-columns:1fr 15rem;gap:clamp(2rem,7vw,5rem);align-items:center;text-align:left;margin:2rem 0}
+header img{width:4.25rem;height:auto;border-radius:23%;box-shadow:0 6px 16px #3d24582b}
+h1{font-size:clamp(2.9rem,10vw,4.5rem);line-height:1.05;letter-spacing:-.06em;margin:.45rem 0 .8rem;font-weight:900}
 span{color:#7439ea}
-p{margin:1rem auto;max-width:24rem}
-a{display:inline-block;background:#04dfcd;color:#06344d;padding:.75rem 1.6rem;border-radius:2rem;font-weight:bold;box-shadow:0 4px #039d9d;text-underline-offset:.2em}
-footer{font-size:.875rem;margin-top:2rem}
+p{margin:.8rem 0}
+a{color:#09364d;text-underline-offset:.2em}
+strong{font-size:.92rem;color:#6029bd}
+ol{padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:1.4rem 0}
+li a{display:flex;align-items:center;justify-content:center;gap:.45rem;text-align:center;font-weight:750;line-height:1.22;height:100%;background:#35e6d5;color:#07364d;box-shadow:0 4px #069f9d;border-radius:1rem;padding:.9rem .5rem;text-decoration:none}
+li+li a{background:#7138df;color:white;box-shadow:0 4px #4920a7}
+li a:hover{transform:translateY(-2px)}
+small{display:block;font-size:.92rem;line-height:1.55;color:#365468}
+.board{width:100%;height:auto;box-shadow:0 0 0 6px #153247,0 18px 42px #291a523b;border-radius:1.7rem;transform:rotate(3deg)}
+footer{font-size:.9rem;padding-top:1rem;border-top:1px solid #14375720;flex-wrap:wrap}
+html[lang=en] [lang=hi],html[lang=hi] [lang=en]{display:none}
+@media(max-width:760px){main{max-width:32rem}section{display:block;margin:1.6rem 0}.board{display:none}header img{width:3.8rem}ol{grid-template-columns:1fr}footer{font-size:.81rem}li a{padding:.9rem}body{background-size:100% 100%;background-attachment:scroll}}
 </style>
 <main>
-  <img src="icon.png" width="144" height="144" alt="">
-  <h1>Arrow <span>King</span></h1>
-  <strong>Find the path. Free every arrow.</strong>
-  <p>Trace each arrow to the edge and tap to clear it. Solve 600 puzzles on Android or take on a new challenge each day.</p>
-  <p><a href="https://kamleshgupta905.github.io/Arrow-King/privacy-policy.html">Privacy policy</a></p>
-  <footer>Kamlesh Gupta · Android games</footer>
+  <header>
+    <img src="icon.png" width="144" height="144" alt="">
+    <nav aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">English</button>
+      <button type="button" data-lang="hi" aria-pressed="false">हिंदी</button>
+    </nav>
+  </header>
+  <section>
+    <div>
+      <strong lang="en">Android playtest · Ages 13+</strong>
+      <strong lang="hi">Android गेम टेस्ट · उम्र 13+</strong>
+      <h1>Arrow <span>King</span></h1>
+      <p lang="en">Can you free every arrow in the maze? Try 600 puzzles and a daily challenge. We’re looking for 12 volunteers to test the game for 14 days.</p>
+      <p lang="hi">क्या आप भूलभुलैया से सारे तीर निकाल पाएँगे? खेलें 600 पहेलियाँ और रोज़ की एक नई चुनौती। हमें 14 दिन के लिए 12 टेस्टर चाहिए।</p>
+      <p lang="en"><b>Use the same Google Play account for both steps.</b></p>
+      <p lang="hi"><b>दोनों चरणों में एक ही Play Store अकाउंट इस्तेमाल करें।</b></p>
+      <ol>
+        <li><a href="https://groups.google.com/g/arrow-king-android-testers" target="_blank" rel="noopener">1. <b lang="en">Join Google Group</b><b lang="hi">ग्रुप जॉइन करें</b></a></li>
+        <li><a href="https://play.google.com/apps/testing/com.kamleshgupta.arrowking" target="_blank" rel="noopener">2. <b lang="en">Join the Play test</b><b lang="hi">Play पर टेस्टर बनें</b></a></li>
+      </ol>
+      <small lang="en">The second link works once Google approves the test. If unavailable, check back later. Select “Become a tester” and install from Play. Group membership alone doesn’t count.</small>
+      <small lang="hi">Google की मंज़ूरी मिलने के बाद दूसरा लिंक काम करेगा। अभी न खुले तो बाद में कोशिश करें। “Become a tester” दबाएँ और Play Store से गेम इंस्टॉल करें। केवल ग्रुप जॉइन करने से टेस्ट शुरू नहीं होगा।</small>
+      <p lang="en">Stay opted in for 14 consecutive days. Play on different days and share private feedback on Google Play. Were any arrows hard to see? Did a hint fail? Tell us the level and phone model.</p>
+      <p lang="hi">लगातार 14 दिन टेस्ट में जुड़े रहें। अलग-अलग दिनों में खेलें और Google Play पर निजी फ़ीडबैक भेजें। कोई तीर साफ़ नहीं दिखा या हिंट नहीं मिला तो लेवल और फ़ोन का मॉडल बताएं।</p>
+      <small lang="en">Free to test. Test ads only. No purchase, ad click or rating required.</small>
+      <small lang="hi">टेस्ट मुफ़्त है। सिर्फ़ टेस्ट विज्ञापन हैं। खरीदारी, विज्ञापन पर क्लिक या रेटिंग देना ज़रूरी नहीं है।</small>
+    </div>
+    <img class="board" src="puzzle.png" alt="A trophy-shaped Arrow King level" width="1080" height="1920">
+  </section>
+  <footer>Kamlesh Gupta · Android games <a href="https://kamleshgupta905.github.io/Arrow-King/privacy-policy.html"><b lang="en">Privacy policy</b><b lang="hi">गोपनीयता नीति</b></a></footer>
 </main>
+<script>
+const buttons = document.querySelectorAll('[data-lang]');
+function chooseLanguage(lang) {
+  document.documentElement.lang = lang;
+  for (const button of buttons) button.setAttribute('aria-pressed',String(button.dataset.lang === lang));
+}
+for (const button of buttons) button.addEventListener('click',()=>chooseLanguage(button.dataset.lang));
+if (navigator.language.startsWith('hi') || location.hash === '#hi') chooseLanguage('hi');
+</script>
 </html>
